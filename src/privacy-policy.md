@@ -13,7 +13,7 @@ U CANFINE is operated by {{ site.companyName }} (registration number {{ site.reg
 
 Our Information Officer is {{ site.infoOfficer }}, [{{ site.emailPrivacy }}](mailto:{{ site.emailPrivacy }}), {{ site.phone }}.
 
-This policy applies to the U CANFINE mobile app, the website ucanfine.com and the U CANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
+This policy applies to the U CANFINE mobile app, the website {{ site.domain }} and the U CANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
 
 ## 2. Information we collect from users
 

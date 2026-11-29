@@ -4,7 +4,7 @@ Nov 26, 2026 · @Ricardo
 
 ## 1. Brief for the AI build agent
 
-Build a small, static, mobile-first website at **ucanfine.com** with four live pages: Home, Privacy Policy, Terms and Conditions, and Account Deletion. All copy is in sections 5–8 of this document; use it verbatim, replacing only the `[SQUARE BRACKET]` placeholders once section 9 is answered.
+Build a small, static, mobile-first website at **ucanfine.co.za** with four live pages: Home, Privacy Policy, Terms and Conditions, and Account Deletion. All copy is in sections 5–8 of this document; use it verbatim, replacing only the `[SQUARE BRACKET]` placeholders once section 9 is answered.
 
 The legal pages are not optional extras. The app already links to Terms of Use, Privacy Policy and Disclaimer, and those links failed in testing (bug list BUG-002, issue 5), so these URLs must be live and stable before the next app build ships. Apple and Google also require a public privacy-policy URL, and Google Play requires a web page where users can request account deletion.
 
@@ -43,7 +43,7 @@ Four pages plus one redirect. The URLs are fixed because the app will hard-link 
 
 **Header:** logo (left), links Home · How it works · FAQ · Contact, "Get the app" button (right).
 
-**Footer (every page):** logo, links to Privacy Policy, Terms and Conditions, Account Deletion, Contact; app-store badges; the company disclosure line `[REGISTERED COMPANY NAME] (Reg. no. [NUMBER]) · [PHYSICAL ADDRESS] · [PHONE] · info@ucanfine.com`; "Patent pending: ZA 2023/04569, PCT/ZA2024/050016"; "© 2026 U CANFINE. All rights reserved." The company line is required by section 43 of the Electronic Communications and Transactions Act.
+**Footer (every page):** logo, links to Privacy Policy, Terms and Conditions, Account Deletion, Contact; app-store badges; the company disclosure line `[REGISTERED COMPANY NAME] (Reg. no. [NUMBER]) · [PHYSICAL ADDRESS] · [PHONE] · info@ucanfine.co.za`; "Patent pending: ZA 2023/04569, PCT/ZA2024/050016"; "© 2026 U CANFINE. All rights reserved." The company line is required by section 43 of the Electronic Communications and Transactions Act.
 
 ## 3. Brand and visual design
 
@@ -179,7 +179,7 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 
 *Contact — `#contact`*
 
-> **Get in touch.** General: info@ucanfine.com · Support: support@ucanfine.com · Privacy: privacy@ucanfine.com · Partnerships and authorities: \[NAME\], \[EMAIL\], \[PHONE\].
+> **Get in touch.** General: info@ucanfine.co.za · Support: support@ucanfine.co.za · Privacy: privacy@ucanfine.co.za · Partnerships and authorities: \[NAME\], \[EMAIL\], \[PHONE\].
 
 ## 6. Page copy: Account Deletion (`/delete-account`)
 
@@ -191,7 +191,7 @@ Google Play requires this page. Contact details live on the Home page (`#contact
 >
 > **In the app:** Account → Settings → Delete account. \[Confirm the path once the feature is built.\]
 >
-> **By email:** send "Delete my account" from your registered email address to privacy@ucanfine.com, with your full name and registered mobile number. We will verify your identity before acting and confirm within 30 days.
+> **By email:** send "Delete my account" from your registered email address to privacy@ucanfine.co.za, with your full name and registered mobile number. We will verify your identity before acting and confirm within 30 days.
 >
 > **What we delete:** your profile, login details, selfie and verification documents, banking details, device identifiers and notification settings.
 >
@@ -199,7 +199,7 @@ Google Play requires this page. Contact details live on the Home page (`#contact
 >
 > **Rewards owed:** any reward already earned is paid out before your account is closed. Submissions still under review when you delete your account are withdrawn and earn no reward \[confirm\].
 >
-> Questions? Read our Privacy Policy or email privacy@ucanfine.com.
+> Questions? Read our Privacy Policy or email privacy@ucanfine.co.za.
 
 ## 7. Privacy Policy (`/privacy-policy`)
 
@@ -215,9 +215,9 @@ Version 1.0 · Last updated: \[DATE\]
 
 U CANFINE is operated by \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]), \[PHYSICAL ADDRESS\], South Africa ("U CANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
 
-Our Information Officer is \[NAME\], privacy@ucanfine.com, \[PHONE\].
+Our Information Officer is \[NAME\], privacy@ucanfine.co.za, \[PHONE\].
 
-This policy applies to the U CANFINE mobile app, the website ucanfine.com and the U CANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
+This policy applies to the U CANFINE mobile app, the website ucanfine.co.za and the U CANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
 
 ### 2. Information we collect from users
 
@@ -285,7 +285,7 @@ After these periods we delete or de-identify the information.
 
 ### 9. Your rights
 
-You may ask us to confirm what information we hold about you and to give you a copy; correct or delete information that is inaccurate, out of date or unlawfully held; object to processing based on legitimate interests; withdraw consent (this may mean you can no longer use the app); and opt out of marketing. Email privacy@ucanfine.com. We will respond within 30 days and may need to verify your identity first. To delete your account, see Account Deletion.
+You may ask us to confirm what information we hold about you and to give you a copy; correct or delete information that is inaccurate, out of date or unlawfully held; object to processing based on legitimate interests; withdraw consent (this may mean you can no longer use the app); and opt out of marketing. Email privacy@ucanfine.co.za. We will respond within 30 days and may need to verify your identity first. To delete your account, see Account Deletion.
 
 You can also complain to the Information Regulator: website inforegulator.org.za, email POPIAComplaints@inforegulator.org.za, general enquiries enquiries@inforegulator.org.za, toll-free 0800 017 160.
 
@@ -299,7 +299,7 @@ We will post changes on this page and update the date above. If a change is sign
 
 ### 12. Contact
 
-Information Officer, \[REGISTERED COMPANY NAME\], \[PHYSICAL ADDRESS\] · privacy@ucanfine.com · \[PHONE\]. Our PAIA manual is available at \[URL or on request\].
+Information Officer, \[REGISTERED COMPANY NAME\], \[PHYSICAL ADDRESS\] · privacy@ucanfine.co.za · \[PHONE\]. Our PAIA manual is available at \[URL or on request\].
 
 ## 8. Terms and Conditions (`/terms`)
 
@@ -313,7 +313,7 @@ Version 1.0 · Last updated: \[DATE\]
 
 ### 1. About these terms
 
-These terms are an agreement between you and \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]) ("U CANFINE", "we", "us"). They apply to the U CANFINE app, the website ucanfine.com and all related services. Our Privacy Policy forms part of these terms.
+These terms are an agreement between you and \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]) ("U CANFINE", "we", "us"). They apply to the U CANFINE app, the website ucanfine.co.za and all related services. Our Privacy Policy forms part of these terms.
 
 You must accept these terms when you register and again each time you log in, at least once every 24 hours, and before capturing or submitting evidence if 24 hours have passed. If you do not accept, you cannot use the app.
 
@@ -323,7 +323,7 @@ You must be at least 18 years old, a South African resident with a valid South A
 
 ### 3. Your account
 
-You may have only one account. Keep your login details private and do not let anyone else use your account or phone to submit evidence. You must log in at least once a day and complete live selfie verification when asked. Tell us immediately at support@ucanfine.com if your account or phone is compromised. You are responsible for everything submitted from your account.
+You may have only one account. Keep your login details private and do not let anyone else use your account or phone to submit evidence. You must log in at least once a day and complete live selfie verification when asked. Tell us immediately at support@ucanfine.co.za if your account or phone is compromised. You are responsible for everything submitted from your account.
 
 ### 4. Safe and lawful use
 
@@ -399,11 +399,11 @@ We may change these terms. The latest version is always on this page, and you wi
 
 ### 15. Law and disputes
 
-These terms are governed by the laws of South Africa. Please contact us first at support@ucanfine.com to resolve any dispute. If it is not resolved within 30 days, either party may refer it to a competent South African court.
+These terms are governed by the laws of South Africa. Please contact us first at support@ucanfine.co.za to resolve any dispute. If it is not resolved within 30 days, either party may refer it to a competent South African court.
 
 ### 16. Contact
 
-&#91;REGISTERED COMPANY NAME\], \[PHYSICAL ADDRESS\] · support@ucanfine.com · \[PHONE\].
+&#91;REGISTERED COMPANY NAME\], \[PHYSICAL ADDRESS\] · support@ucanfine.co.za · \[PHONE\].
 
 ## 9. Open items to confirm before go-live
 
@@ -416,7 +416,7 @@ The site can be built now with placeholders, but it cannot go live until these a
 - [ ] **Attorney review.** Have both legal pages reviewed, especially the processing of offenders' information (alleged criminal behaviour is special personal information under POPIA), the biometric selfie consent, and the liability clauses.
 - [ ] **Free legal support in court.** The DPP deck promises legal representation at no cost. Confirm it is a firm commitment before it appears on the site (Home safety section, Terms 7).
 - [ ] **Reaction-unit service.** Is it launching? If not, remove it from the FAQ and Terms 10.
-- [ ] **Mailboxes.** Create info@, support@ and privacy@ucanfine.com, and name a contact for authorities and partners.
+- [ ] **Mailboxes.** Create info@, support@ and privacy@ucanfine.co.za, and name a contact for authorities and partners.
 - [ ] **Account deletion in the app.** Confirm the in-app path, and what happens to submissions still under review.
 - [ ] **Brand files.** Supply the official logo and app colours; otherwise the interim wordmark and proposed palette go live.
 - [ ] **Store listings.** App Store and Google Play URLs for the badges, and add `/privacy-policy` and `/delete-account` to both listings.
@@ -428,7 +428,7 @@ The site can be built now with placeholders, but it cannot go live until these a
 - [ ] **Hero image.** Quick Capture mock-up on navy, or the 2400 px hero photo? Built with the mock-up for now.
 - [ ] **Home statistics.** The figures (11 000 deaths in 2025, R205 billion) need a cited source before go-live.
 - [ ] **Accepted version log.** The app must log the Terms and Privacy Policy version each user accepts; old versions are not published, only tagged in git.
-- [ ] **`www` subdomain.** Bind `www.ucanfine.com` and redirect it to the bare domain, or leave it unbound?
+- [x] **`www` subdomain.** Bind `www.ucanfine.co.za` and redirect it to the bare domain. Decided: redirect.
 - [ ] **Reward payment period.** Terms 8.3 says rewards are paid within a number of days of becoming due; set the number.
 - [ ] **Effective date.** Set the "Last updated" date on the Privacy Policy and Terms at publish.
 

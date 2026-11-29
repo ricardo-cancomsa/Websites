@@ -9,7 +9,7 @@ updated: "[DATE]"
 
 ## 1. About these terms
 
-These terms are an agreement between you and {{ site.companyName }} (registration number {{ site.regNo }}) ("U CANFINE", "we", "us"). They apply to the U CANFINE app, the website ucanfine.com and all related services. Our [Privacy Policy](/privacy-policy/) forms part of these terms.
+These terms are an agreement between you and {{ site.companyName }} (registration number {{ site.regNo }}) ("U CANFINE", "we", "us"). They apply to the U CANFINE app, the website {{ site.domain }} and all related services. Our [Privacy Policy](/privacy-policy/) forms part of these terms.
 
 You must accept these terms when you register and again each time you log in, at least once every 24 hours, and before capturing or submitting evidence if 24 hours have passed. If you do not accept, you cannot use the app.
 
