@@ -43,53 +43,49 @@ Four pages plus one redirect. The URLs are fixed because the app will hard-link 
 
 **Header:** logo (left), links Home · How it works · FAQ · Contact, "Get the app" button (right).
 
-**Footer (every page):** logo, links to Privacy Policy, Terms and Conditions, Account Deletion, Contact; app-store badges; the company disclosure line `[REGISTERED COMPANY NAME] (Reg. no. [NUMBER]) · [PHYSICAL ADDRESS] · [PHONE] · info@ucanfine.co.za`; "Patent pending: ZA 2023/04569, PCT/ZA2024/050016"; "© 2026 UCANFINE. All rights reserved." The company line is required by section 43 of the Electronic Communications and Transactions Act.
+**Footer (every page):** links to Privacy Policy, Terms and Conditions, Account Deletion, Contact; app-store badges; the company disclosure line `[REGISTERED COMPANY NAME] (Reg. no. [NUMBER]) · [PHYSICAL ADDRESS] · [PHONE] · info@ucanfine.co.za`; "Patent pending: ZA 2023/04569, PCT/ZA2024/050016"; "© 2026 UCANFINE. All rights reserved." The company line is required by section 43 of the Electronic Communications and Transactions Act.
 
 ## 3. Brand and visual design
 
-The look is serious and civic, not playful: a road-safety service that handles evidence and pays people. Navy and road-sign amber carry the brand; status colours match the app's submission states. If the app's own colours differ, the app wins and the agent should take hex values from the app build.
+The look is serious and civic, not playful: a road-safety service that handles evidence and pays people. The official logo carries the brand: a red dotted X over a black wordmark, on white. The palette is taken from the logo's red, with black and white.
 
-**Colour palette (proposed)**
+**Colour palette**
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| `--navy` | `#0B1F3A` | Header, footer, headings, primary text on light backgrounds |
-| `--amber` | `#FFB400` | Primary buttons, highlights, logo accent (road-sign yellow) |
-| `--white` | `#FFFFFF` | Page background |
-| `--mist` | `#F3F5F8` | Alternate section background, cards |
-| `--slate` | `#5B6B7F` | Secondary text, captions |
-| `--green` | `#1E9E5A` | "Accepted" status, success messages |
-| `--red` | `#D64545` | "Declined" status, errors |
-| `--blue` | `#2F6FDE` | Links, "Under Review" status |
+| `--ink` | `#111111` | Text; hero and footer backgrounds |
+| `--red` | `#BE1922` | Buttons, links, icons (the middle of the logo's red gradient) |
+| `--white` | `#FFFFFF` | Page and header background |
+| `--mist` | `#F4F4F4` | Alternate section background, cards |
+| `--slate` | `#5F5F5F` | Secondary text, captions |
 
-Amber buttons take navy text (white on amber fails contrast). Provide a dark-mode set by swapping `--white`/`--navy` backgrounds and keeping amber.
+Red buttons take white text (6.27:1). On black backgrounds red is a fill only: red text on black is 3.0:1. The header is white, because the logo is made for a white background. Provide a dark-mode set by swapping `--white`/`--ink` backgrounds and keeping red.
 
 **Typography**
 
 - Headings: Montserrat 700 (Google Fonts), fallback `system-ui, sans-serif`.
 - Body: Inter 400/600, fallback `system-ui, sans-serif`. Body 17 px, line height 1.6; legal pages 16 px with max line length 75 characters.
-- Name styling: always **UCANFINE** in headings and legal text (capitals, one space). The app store name may read "UCANFINE"; do not mix styles on one page.
+- Name styling: always **UCANFINE**, in capitals with no space.
 
 **Imagery**
 
 - Real phone mock-ups of the app (Quick Capture, Create Offence, Dashboard) are the main visuals.
 - Photography: South African roads, minibus taxis and urban intersections, shot from a pedestrian or passenger point of view. No identifiable faces or legible number plates in marketing images.
 - Never show anyone using a phone while driving. If a car interior is shown, the phone sits in a dashboard cradle.
-- Icons: one outline set (Lucide or Phosphor), 2 px stroke, navy or amber.
+- Icons: one outline set (Lucide or Phosphor), 2 px stroke, red.
 
 **Tone of copy:** plain, direct, civic. "You" for the user. No hype words, no guaranteed-earnings language.
 
 ## 4. Asset list
 
-No image files exist in the project folder yet, so most assets must be exported from the app build or supplied by the team. The agent builds with the interim logo below and labelled placeholders, then swaps in finals.
+No image files exist in the project folder yet, so most assets must be exported from the app build or supplied by the team. The official logo has been supplied as a PNG; the agent builds with it and labelled placeholders, then swaps in finals.
 
 | Asset | Spec | Source | Used on |
 | --- | --- | --- | --- |
-| Logo, full colour | SVG + PNG at 2x, transparent | App splash screen / designer | Header, footer |
-| Logo, white (reversed) | SVG | Designer | Navy footer, hero |
+| Logo, full colour | SVG + PNG at 2x, transparent | Supplied as PNG; SVG still wanted from the designer | Header |
 | App icon | 1024 × 1024 PNG | App build (store icon) | Hero, "Get the app" section |
-| Favicon set | `favicon.ico` 32 px, `icon.svg`, `apple-touch-icon.png` 180 px | Generated from app icon | All pages |
-| Open Graph image | 1200 × 630 PNG, logo + tagline on navy | Agent generates | Social link previews |
+| Favicon set | `icon.png` 64 px, `apple-touch-icon.png` 180 px | Cropped from the logo's dotted X | All pages |
+| Open Graph image | 1200 × 630 PNG, logo on white | Agent generates | Social link previews |
 | Screenshot: Quick Capture | Phone mock-up, 1290 × 2796 PNG | Current app build | Home, step 1 |
 | Screenshot: Create Offence (offence type list) | As above | Current app build | Home, step 2 |
 | Screenshot: Dashboard (Submitted / Under Review / Accepted / Declined) | As above, test data only | Current app build | Home, step 3 |
@@ -101,25 +97,13 @@ No image files exist in the project folder yet, so most assets must be exported 
 
 Screenshots must show test data only: no real ID numbers, faces or number plates. Until store listings are live, badges link to `#contact` with the label "Coming soon".
 
-**Interim wordmark** (use until the official logo is supplied):
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" role="img" aria-label="UCANFINE">
-  <rect x="0" y="4" width="40" height="40" rx="9" fill="#FFB400"/>
-  <path d="M12 14v11a8 8 0 0 0 16 0V14" fill="none" stroke="#0B1F3A" stroke-width="4.5" stroke-linecap="round"/>
-  <text x="52" y="33" font-family="Montserrat, system-ui, sans-serif" font-weight="700" font-size="24" fill="#0B1F3A" letter-spacing="1">UCANFINE</text>
-</svg>
-```
-
-For the reversed version, change the text fill to `#FFFFFF`.
-
 ## 5. Page copy: Home (`/`)
 
 Use the copy below as written. Section labels in *italics* are for the agent and are not displayed.
 
-*Hero (navy background, phone mock-up of Quick Capture on the right)*
+*Hero (black background, phone mock-up of Quick Capture on the right)*
 
-> **Change driver behaviour. Save lives.**
+> **Safe driving. Save lives. Get paid.**
 >
 > UCANFINE lets vetted South Africans capture traffic offences and crimes on their phones and send the evidence straight to qualified traffic officers. When your evidence leads to a fine, you get paid.
 >
@@ -418,14 +402,14 @@ The site can be built now with placeholders, but it cannot go live until these a
 - [ ] **Reaction-unit service.** Is it launching? If not, remove it from the FAQ and Terms 10.
 - [ ] **Mailboxes.** Create info@, support@ and privacy@ucanfine.co.za, and name a contact for authorities and partners.
 - [ ] **Account deletion in the app.** Confirm the in-app path, and what happens to submissions still under review.
-- [ ] **Brand files.** Supply the official logo and app colours; otherwise the interim wordmark and proposed palette go live.
+- [ ] **Brand files.** Logo supplied as PNG and the palette taken from it. Still wanted: an SVG version of the logo.
 - [ ] **Store listings.** App Store and Google Play URLs for the badges, and add `/privacy-policy` and `/delete-account` to both listings.
 - [ ] **App links.** Point the app's Terms of Use, Privacy Policy and Disclaimer links to `/terms`, `/privacy-policy` and `/disclaimer` (closes BUG-002 and issue 5).
 - [ ] **PAIA manual.** Publish one, or state it is available on request.
 - [ ] **Free legal support wording.** Home promises it firmly; Terms 7 hedges ("where we elect to"). Pick one.
 - [ ] **Reward trigger in the FAQ.** The reward trigger item above names the FAQ, but no FAQ answer mentions rewards.
 - [ ] **"Get the app" button.** Until the store listings go live it points at `#contact`. Keep it, or hide it until live?
-- [ ] **Hero image.** Quick Capture mock-up on navy, or the 2400 px hero photo? Built with the mock-up for now.
+- [ ] **Hero image.** Quick Capture mock-up on black, or the 2400 px hero photo? Built with the mock-up for now.
 - [ ] **Home statistics.** The figures (11 000 deaths in 2025, R205 billion) need a cited source before go-live.
 - [ ] **Accepted version log.** The app must log the Terms and Privacy Policy version each user accepts; old versions are not published, only tagged in git.
 - [x] **`www` subdomain.** Bind `www.ucanfine.co.za` and redirect it to the bare domain. Decided: redirect.

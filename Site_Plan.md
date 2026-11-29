@@ -56,7 +56,7 @@ src/
   assets/
     site.css
     fonts/
-    img/                      wordmark, favicons, OG image, labelled placeholders
+    img/                      logo, favicons, OG image, labelled placeholders
 ```
 
 ## Mechanics
@@ -67,8 +67,8 @@ src/
 - **"On this page":** one filter collects `<h2 id>` + text from the rendered content. The layout renders
   that list twice: a collapsed `<details>` shown below 960 px, and a `position: sticky` `<nav>` shown
   from 960 px. One source, two presentations, no JS. No fixed overlays (in-app browser).
-- **Header:** wordmark left; links Home · How it works · FAQ · Contact and "Get the app" right. Below
-  ~640 px the links wrap to a second row under the wordmark. Links use `/#how-it-works` etc. so they work
+- **Header:** logo left; links Home · How it works · FAQ · Contact and "Get the app" right. Below
+  ~640 px the links wrap to a second row under the logo. Links use `/#how-it-works` etc. so they work
   from every page.
 - **Heading levels:** legal title `<h1>`, sections `<h2>` (the brief jumps `#` → `###`).
 - **Cross-references:** "see Account Deletion", "Privacy Policy" and similar become links. Wording unchanged.
@@ -82,20 +82,19 @@ src/
 
 ## Colours
 
-The status colours in the brief fail WCAG AA as text (green 3.45:1, red 4.38:1 on white; blue 4.32:1 on
-mist). They are replaced outright with darker shades that pass on both white and mist. One token each,
-used for text and badge fills; white text on each fill also passes.
+Taken from the official logo (red dotted X over a black wordmark, PNG on transparent), which replaces
+the brief's navy and amber palette and its interim wordmark. `--red` is the middle of the logo's
+gradient (`#88111A` to `#FB1C24`).
 
-| Token | Brief | Site | on white | on mist |
+| Token | Value | Use | on white | on mist |
 |---|---|---|---|---|
-| `--green` | `#1E9E5A` | `#187E48` | 5.10 | 4.67 |
-| `--red` | `#D64545` | `#D13030` | 5.03 | 4.60 |
-| `--blue` | `#2F6FDE` | `#2669DD` | 5.06 | 4.64 |
+| `--ink` | `#111111` | Text; hero and footer bands (`.dark`) | 18.88 | |
+| `--red` | `#BE1922` | Buttons (white text), links, icons, focus ring | 6.27 | 5.70 |
+| `--white` | `#FFFFFF` | Page and header background | | |
+| `--mist` | `#F4F4F4` | Light bands, cards | | |
+| `--slate` | `#5F5F5F` | Muted text | 6.39 | 5.81 |
 
-Unchanged: `--navy #0B1F3A`, `--amber #FFB400`, `--white #FFFFFF`, `--mist #F3F5F8`, `--slate #5B6B7F`
-(5.45 on white, 4.99 on mist).
+Rule: on `.dark` bands red is a fill only (buttons with white text). Red text on ink is 3.01:1.
 
-Rule: amber is a fill only (buttons, logo), always with navy text. Amber text on white is 1.78:1.
-
-If the app's own status colours are supplied, the brief says the app wins; re-check contrast before
-swapping them in.
+The header is white because the logo is made for white; the footer drops the logo, since its black
+wordmark disappears on ink. The brief's status colours are not used on the site.
