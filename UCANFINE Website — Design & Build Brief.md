@@ -1,4 +1,4 @@
-# U CANFINE Website — Design & Build Brief
+# UCANFINE Website — Design & Build Brief
 
 Nov 26, 2026 · @Ricardo
 
@@ -43,7 +43,7 @@ Four pages plus one redirect. The URLs are fixed because the app will hard-link 
 
 **Header:** logo (left), links Home · How it works · FAQ · Contact, "Get the app" button (right).
 
-**Footer (every page):** logo, links to Privacy Policy, Terms and Conditions, Account Deletion, Contact; app-store badges; the company disclosure line `[REGISTERED COMPANY NAME] (Reg. no. [NUMBER]) · [PHYSICAL ADDRESS] · [PHONE] · info@ucanfine.co.za`; "Patent pending: ZA 2023/04569, PCT/ZA2024/050016"; "© 2026 U CANFINE. All rights reserved." The company line is required by section 43 of the Electronic Communications and Transactions Act.
+**Footer (every page):** logo, links to Privacy Policy, Terms and Conditions, Account Deletion, Contact; app-store badges; the company disclosure line `[REGISTERED COMPANY NAME] (Reg. no. [NUMBER]) · [PHYSICAL ADDRESS] · [PHONE] · info@ucanfine.co.za`; "Patent pending: ZA 2023/04569, PCT/ZA2024/050016"; "© 2026 UCANFINE. All rights reserved." The company line is required by section 43 of the Electronic Communications and Transactions Act.
 
 ## 3. Brand and visual design
 
@@ -68,7 +68,7 @@ Amber buttons take navy text (white on amber fails contrast). Provide a dark-mod
 
 - Headings: Montserrat 700 (Google Fonts), fallback `system-ui, sans-serif`.
 - Body: Inter 400/600, fallback `system-ui, sans-serif`. Body 17 px, line height 1.6; legal pages 16 px with max line length 75 characters.
-- Name styling: always **U CANFINE** in headings and legal text (capitals, one space). The app store name may read "UCANFINE"; do not mix styles on one page.
+- Name styling: always **UCANFINE** in headings and legal text (capitals, one space). The app store name may read "UCANFINE"; do not mix styles on one page.
 
 **Imagery**
 
@@ -104,10 +104,10 @@ Screenshots must show test data only: no real ID numbers, faces or number plates
 **Interim wordmark** (use until the official logo is supplied):
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" role="img" aria-label="U CANFINE">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" role="img" aria-label="UCANFINE">
   <rect x="0" y="4" width="40" height="40" rx="9" fill="#FFB400"/>
   <path d="M12 14v11a8 8 0 0 0 16 0V14" fill="none" stroke="#0B1F3A" stroke-width="4.5" stroke-linecap="round"/>
-  <text x="52" y="33" font-family="Montserrat, system-ui, sans-serif" font-weight="700" font-size="24" fill="#0B1F3A" letter-spacing="1">U CANFINE</text>
+  <text x="52" y="33" font-family="Montserrat, system-ui, sans-serif" font-weight="700" font-size="24" fill="#0B1F3A" letter-spacing="1">UCANFINE</text>
 </svg>
 ```
 
@@ -121,7 +121,7 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 
 > **Change driver behaviour. Save lives.**
 >
-> U CANFINE lets vetted South Africans capture traffic offences and crimes on their phones and send the evidence straight to qualified traffic officers. When your evidence leads to a fine, you get paid.
+> UCANFINE lets vetted South Africans capture traffic offences and crimes on their phones and send the evidence straight to qualified traffic officers. When your evidence leads to a fine, you get paid.
 >
 > &#91;Get the app\]  \[How it works\]
 
@@ -133,7 +133,7 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 >
 > **Too few officers** are on the road to enforce the rules.
 >
-> Road safety is a shared responsibility. U CANFINE puts more eyes on the road, without more cameras on poles.
+> Road safety is a shared responsibility. UCANFINE puts more eyes on the road, without more cameras on poles.
 
 *How it works — `#how-it-works` (three columns, one screenshot each)*
 
@@ -141,7 +141,7 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 >
 > **2. Submit.** Choose the offence type from the list, confirm the vehicle registration and submit. You can follow every submission on your dashboard: Submitted, Under Review, Accepted or Declined.
 >
-> **3. Adjudicate and issue.** Qualified traffic officers at the U CANFINE Adjudication Centre review your evidence. If it is accepted, the infringement notice is sent to the offender through the relevant authority. Crimes are referred to SAPS.
+> **3. Adjudicate and issue.** Qualified traffic officers at the UCANFINE Adjudication Centre review your evidence. If it is accepted, the infringement notice is sent to the offender through the relevant authority. Crimes are referred to SAPS.
 
 *Who can join (mist background, icon `user-check`)*
 
@@ -151,19 +151,19 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 
 *Safety — `#safety` (icon `car`, Car Mode screenshot)*
 
-> **Never use your phone while driving.** If you are driving, U CANFINE only works with your phone in a certified dashboard cradle and the app in Car Mode. Car Mode records continuously in a short loop, so one tap saves what just happened.
+> **Never use your phone while driving.** If you are driving, UCANFINE only works with your phone in a certified dashboard cradle and the app in Car Mode. Car Mode records continuously in a short loop, so one tap saves what just happened.
 >
 > **Never put yourself at risk.** Do not confront, follow or approach anyone. Capture only what you can safely see from where you are.
 >
-> **Built for court.** Original, unedited files, a recorded chain of custody, and the date, time and location on every capture. If you are subpoenaed to give evidence, \[U CANFINE's legal team will support you at no cost\].
+> **Built for court.** Original, unedited files, a recorded chain of custody, and the date, time and location on every capture. If you are subpoenaed to give evidence, \[UCANFINE's legal team will support you at no cost\].
 
 *Rewards (icon `wallet`)*
 
-> **Get paid when your evidence counts.** You earn a reward for each submission that is accepted and results in a fine being \[issued / paid\]. Declined submissions earn nothing. Reward amounts are shown in the app. U CANFINE does not handle speeding offences.
+> **Get paid when your evidence counts.** You earn a reward for each submission that is accepted and results in a fine being \[issued / paid\]. Declined submissions earn nothing. Reward amounts are shown in the app. UCANFINE does not handle speeding offences.
 
 *FAQ — `#faq` (accordion)*
 
-> **Is U CANFINE free?** Yes, the app is free to download and use. \[Optional paid add-on: an emergency reaction-unit service.\]
+> **Is UCANFINE free?** Yes, the app is free to download and use. \[Optional paid add-on: an emergency reaction-unit service.\]
 >
 > **What can I report?** Traffic offences such as red-light violations, illegal overtaking, using a phone while driving, and stopping in prohibited zones, plus criminal incidents. Speeding is not handled through the app.
 >
@@ -185,7 +185,7 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 
 Google Play requires this page. Contact details live on the Home page (`#contact`), so no separate contact page is needed.
 
-> **Delete your U CANFINE account**
+> **Delete your UCANFINE account**
 >
 > You can ask us to delete your account and personal information at any time.
 >
@@ -207,17 +207,17 @@ Draft written to the Protection of Personal Information Act 4 of 2013 (POPIA). P
 
 ---
 
-# U CANFINE Privacy Policy
+# UCANFINE Privacy Policy
 
 Version 1.0 · Last updated: \[DATE\]
 
 ### 1. Who we are
 
-U CANFINE is operated by \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]), \[PHYSICAL ADDRESS\], South Africa ("U CANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
+UCANFINE is operated by \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]), \[PHYSICAL ADDRESS\], South Africa ("UCANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
 
 Our Information Officer is \[NAME\], privacy@ucanfine.co.za, \[PHONE\].
 
-This policy applies to the U CANFINE mobile app, the website ucanfine.co.za and the U CANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
+This policy applies to the UCANFINE mobile app, the website ucanfine.co.za and the UCANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
 
 ### 2. Information we collect from users
 
@@ -291,7 +291,7 @@ You can also complain to the Information Regulator: website inforegulator.org.za
 
 ### 10. Children
 
-U CANFINE is only for people aged 18 and older. We do not knowingly register anyone younger. Children may appear in evidence; that evidence is used only as described in section 3.
+UCANFINE is only for people aged 18 and older. We do not knowingly register anyone younger. Children may appear in evidence; that evidence is used only as described in section 3.
 
 ### 11. Changes to this policy
 
@@ -307,17 +307,17 @@ Clauses in **bold** limit your rights or create risk for you; the Consumer Prote
 
 ---
 
-# U CANFINE Terms and Conditions
+# UCANFINE Terms and Conditions
 
 Version 1.0 · Last updated: \[DATE\]
 
 ### 1. About these terms
 
-These terms are an agreement between you and \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]) ("U CANFINE", "we", "us"). They apply to the U CANFINE app, the website ucanfine.co.za and all related services. Our Privacy Policy forms part of these terms.
+These terms are an agreement between you and \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]) ("UCANFINE", "we", "us"). They apply to the UCANFINE app, the website ucanfine.co.za and all related services. Our Privacy Policy forms part of these terms.
 
 You must accept these terms when you register and again each time you log in, at least once every 24 hours, and before capturing or submitting evidence if 24 hours have passed. If you do not accept, you cannot use the app.
 
-### 2. Who can use U CANFINE
+### 2. Who can use UCANFINE
 
 You must be at least 18 years old, a South African resident with a valid South African ID, and approved through our verification process, including identity, address, credit and criminal record checks. You must use a phone make and model that we have approved. We may refuse or cancel registration at our discretion, and we do not have to give reasons.
 
@@ -337,7 +337,7 @@ You may have only one account. Keep your login details private and do not let an
 
 ### 5. Evidence rules
 
-5.1 All evidence must be captured inside the U CANFINE app. Evidence from your gallery, other apps or other devices is not accepted.
+5.1 All evidence must be captured inside the UCANFINE app. Evidence from your gallery, other apps or other devices is not accepted.
 
 5.2 You must not edit, alter, stage, fabricate, filter or share evidence, or try to bypass the app's encryption, date, time or location stamps.
 
@@ -351,11 +351,11 @@ You may have only one account. Keep your login details private and do not let an
 
 ### 6. Adjudication
 
-Every submission is reviewed by qualified traffic officers at the U CANFINE Adjudication Centre, and may be accepted or declined. Accepted traffic offences are referred to the relevant authority for an infringement notice. Crimes are referred to SAPS. Adjudication decisions are final for the purpose of rewards. The authority or a court may still withdraw or cancel a fine, and we have no control over that.
+Every submission is reviewed by qualified traffic officers at the UCANFINE Adjudication Centre, and may be accepted or declined. Accepted traffic offences are referred to the relevant authority for an infringement notice. Crimes are referred to SAPS. Adjudication decisions are final for the purpose of rewards. The authority or a court may still withdraw or cancel a fine, and we have no control over that.
 
 ### 7. Court appearances
 
-**By using U CANFINE you agree to give evidence in court about your submission if you are subpoenaed.** We will tell you if this is required and, \[where we elect to, our legal team will support you at no cost to you\]. If you fail to comply with a subpoena, you may face legal consequences and your account may be suspended.
+**By using UCANFINE you agree to give evidence in court about your submission if you are subpoenaed.** We will tell you if this is required and, \[where we elect to, our legal team will support you at no cost to you\]. If you fail to comply with a subpoena, you may face legal consequences and your account may be suspended.
 
 ### 8. Rewards
 
@@ -365,7 +365,7 @@ Every submission is reviewed by qualified traffic officers at the U CANFINE Adju
 
 8.3 Rewards are paid by EFT to a South African bank account in your name, within \[X\] days of the reward becoming due.
 
-8.4 Rewards are income. You are responsible for declaring them and paying any tax due. Using U CANFINE does not make you our employee, agent or a law-enforcement officer.
+8.4 Rewards are income. You are responsible for declaring them and paying any tax due. Using UCANFINE does not make you our employee, agent or a law-enforcement officer.
 
 **8.5 We do not guarantee any level of earnings.**
 
@@ -373,7 +373,7 @@ Every submission is reviewed by qualified traffic officers at the U CANFINE Adju
 
 You keep any rights you have in your evidence, but you give us a perpetual, irrevocable, royalty-free licence to store, copy, analyse, use and share it with authorities and courts, and to use it in de-identified form to improve our systems. You confirm that you have the right to give us this licence.
 
-The app, website, software, trademarks and content belong to U CANFINE or our licensors and are protected by law, including patent applications ZA 2023/04569 and PCT/ZA2024/050016. You may not copy, reverse-engineer or modify the app.
+The app, website, software, trademarks and content belong to UCANFINE or our licensors and are protected by law, including patent applications ZA 2023/04569 and PCT/ZA2024/050016. You may not copy, reverse-engineer or modify the app.
 
 ### 10. Optional paid services
 
@@ -385,13 +385,13 @@ We may offer optional paid services, such as an emergency reaction-unit service.
 
 ### 12. Disclaimer {#disclaimer}
 
-U CANFINE is a reporting tool. We are not a traffic authority, the police or an emergency service. Do not rely on the app in an emergency; call 10111 or 112.
+UCANFINE is a reporting tool. We are not a traffic authority, the police or an emergency service. Do not rely on the app in an emergency; call 10111 or 112.
 
 **The app is provided "as is". We do not guarantee that it will always be available, error-free or compatible with your phone, or that any submission will be accepted, prosecuted or result in a fine.**
 
 ### 13. Limitation of liability
 
-**To the extent the law allows, U CANFINE is not liable for any loss, injury or damage arising from your use of the app, including from actions you take to capture evidence, from offenders or third parties, or from decisions of authorities or courts. Our total liability to you is limited to the rewards owed to you under these terms.** You indemnify us against claims arising from your breach of these terms or the law. Nothing in these terms limits liability for gross negligence or any right you have under the Consumer Protection Act that cannot be excluded.
+**To the extent the law allows, UCANFINE is not liable for any loss, injury or damage arising from your use of the app, including from actions you take to capture evidence, from offenders or third parties, or from decisions of authorities or courts. Our total liability to you is limited to the rewards owed to you under these terms.** You indemnify us against claims arising from your breach of these terms or the law. Nothing in these terms limits liability for gross negligence or any right you have under the Consumer Protection Act that cannot be excluded.
 
 ### 14. Changes
 
@@ -409,7 +409,7 @@ These terms are governed by the laws of South Africa. Please contact us first at
 
 The site can be built now with placeholders, but it cannot go live until these are answered. The first five block publication.
 
-- [ ] **Operating entity.** Which registered company operates U CANFINE: its name, registration number, physical address and phone. Needed for the footer, both legal pages and ECTA section 43.
+- [ ] **Operating entity.** Which registered company operates UCANFINE: its name, registration number, physical address and phone. Needed for the footer, both legal pages and ECTA section 43.
 - [ ] **Information Officer.** Name the Information Officer and confirm registration with the Information Regulator.
 - [ ] **Reward trigger.** Sources conflict: the attorney briefing says the user is paid once the fine is issued; the decks say on approval and collection of the fine. Pick one for Home, Terms 8.1 and the FAQ.
 - [ ] **Retention periods.** Device media retention is 7 days in the bug list (issue 18) and 60 days in BUG-005. Also set periods for evidence, declined submissions and verification documents (Privacy Policy section 8).

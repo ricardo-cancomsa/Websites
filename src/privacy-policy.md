@@ -1,6 +1,6 @@
 ---
-title: U CANFINE Privacy Policy
-description: How U CANFINE collects, uses, shares and protects personal information under POPIA.
+title: UCANFINE Privacy Policy
+description: How UCANFINE collects, uses, shares and protects personal information under POPIA.
 layout: legal.njk
 permalink: /privacy-policy/
 version: "1.0"
@@ -9,11 +9,11 @@ updated: "[DATE]"
 
 ## 1. Who we are
 
-U CANFINE is operated by {{ site.companyName }} (registration number {{ site.regNo }}), {{ site.address }}, South Africa ("U CANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
+UCANFINE is operated by {{ site.companyName }} (registration number {{ site.regNo }}), {{ site.address }}, South Africa ("UCANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
 
 Our Information Officer is {{ site.infoOfficer }}, [{{ site.emailPrivacy }}](mailto:{{ site.emailPrivacy }}), {{ site.phone }}.
 
-This policy applies to the U CANFINE mobile app, the website {{ site.domain }} and the U CANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
+This policy applies to the UCANFINE mobile app, the website {{ site.domain }} and the UCANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
 
 ## 2. Information we collect from users
 
@@ -87,7 +87,7 @@ You can also complain to the Information Regulator: website inforegulator.org.za
 
 ## 10. Children
 
-U CANFINE is only for people aged 18 and older. We do not knowingly register anyone younger. Children may appear in evidence; that evidence is used only as described in section 3.
+UCANFINE is only for people aged 18 and older. We do not knowingly register anyone younger. Children may appear in evidence; that evidence is used only as described in section 3.
 
 ## 11. Changes to this policy
 

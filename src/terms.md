@@ -1,6 +1,6 @@
 ---
-title: U CANFINE Terms and Conditions
-description: The terms for using the U CANFINE app, website and related services.
+title: UCANFINE Terms and Conditions
+description: The terms for using the UCANFINE app, website and related services.
 layout: legal.njk
 permalink: /terms/
 version: "1.0"
@@ -9,11 +9,11 @@ updated: "[DATE]"
 
 ## 1. About these terms
 
-These terms are an agreement between you and {{ site.companyName }} (registration number {{ site.regNo }}) ("U CANFINE", "we", "us"). They apply to the U CANFINE app, the website {{ site.domain }} and all related services. Our [Privacy Policy](/privacy-policy/) forms part of these terms.
+These terms are an agreement between you and {{ site.companyName }} (registration number {{ site.regNo }}) ("UCANFINE", "we", "us"). They apply to the UCANFINE app, the website {{ site.domain }} and all related services. Our [Privacy Policy](/privacy-policy/) forms part of these terms.
 
 You must accept these terms when you register and again each time you log in, at least once every 24 hours, and before capturing or submitting evidence if 24 hours have passed. If you do not accept, you cannot use the app.
 
-## 2. Who can use U CANFINE
+## 2. Who can use UCANFINE
 
 You must be at least 18 years old, a South African resident with a valid South African ID, and approved through our verification process, including identity, address, credit and criminal record checks. You must use a phone make and model that we have approved. We may refuse or cancel registration at our discretion, and we do not have to give reasons.
 
@@ -33,7 +33,7 @@ You may have only one account. Keep your login details private and do not let an
 
 ## 5. Evidence rules
 
-5.1 All evidence must be captured inside the U CANFINE app. Evidence from your gallery, other apps or other devices is not accepted.
+5.1 All evidence must be captured inside the UCANFINE app. Evidence from your gallery, other apps or other devices is not accepted.
 
 5.2 You must not edit, alter, stage, fabricate, filter or share evidence, or try to bypass the app's encryption, date, time or location stamps.
 
@@ -47,11 +47,11 @@ You may have only one account. Keep your login details private and do not let an
 
 ## 6. Adjudication
 
-Every submission is reviewed by qualified traffic officers at the U CANFINE Adjudication Centre, and may be accepted or declined. Accepted traffic offences are referred to the relevant authority for an infringement notice. Crimes are referred to SAPS. Adjudication decisions are final for the purpose of rewards. The authority or a court may still withdraw or cancel a fine, and we have no control over that.
+Every submission is reviewed by qualified traffic officers at the UCANFINE Adjudication Centre, and may be accepted or declined. Accepted traffic offences are referred to the relevant authority for an infringement notice. Crimes are referred to SAPS. Adjudication decisions are final for the purpose of rewards. The authority or a court may still withdraw or cancel a fine, and we have no control over that.
 
 ## 7. Court appearances
 
-**By using U CANFINE you agree to give evidence in court about your submission if you are subpoenaed.** We will tell you if this is required and, {{ site.legalSupportTerms }}. If you fail to comply with a subpoena, you may face legal consequences and your account may be suspended.
+**By using UCANFINE you agree to give evidence in court about your submission if you are subpoenaed.** We will tell you if this is required and, {{ site.legalSupportTerms }}. If you fail to comply with a subpoena, you may face legal consequences and your account may be suspended.
 
 ## 8. Rewards
 
@@ -61,7 +61,7 @@ Every submission is reviewed by qualified traffic officers at the U CANFINE Adju
 
 8.3 Rewards are paid by EFT to a South African bank account in your name, within [X] days of the reward becoming due.
 
-8.4 Rewards are income. You are responsible for declaring them and paying any tax due. Using U CANFINE does not make you our employee, agent or a law-enforcement officer.
+8.4 Rewards are income. You are responsible for declaring them and paying any tax due. Using UCANFINE does not make you our employee, agent or a law-enforcement officer.
 
 **8.5 We do not guarantee any level of earnings.**
 
@@ -69,7 +69,7 @@ Every submission is reviewed by qualified traffic officers at the U CANFINE Adju
 
 You keep any rights you have in your evidence, but you give us a perpetual, irrevocable, royalty-free licence to store, copy, analyse, use and share it with authorities and courts, and to use it in de-identified form to improve our systems. You confirm that you have the right to give us this licence.
 
-The app, website, software, trademarks and content belong to U CANFINE or our licensors and are protected by law, including patent applications {{ site.patents | join(" and ") }}. You may not copy, reverse-engineer or modify the app.
+The app, website, software, trademarks and content belong to UCANFINE or our licensors and are protected by law, including patent applications {{ site.patents | join(" and ") }}. You may not copy, reverse-engineer or modify the app.
 
 ## 10. Optional paid services
 
@@ -81,13 +81,13 @@ We may offer optional paid services, such as an emergency reaction-unit service.
 
 ## 12. Disclaimer
 
-U CANFINE is a reporting tool. We are not a traffic authority, the police or an emergency service. Do not rely on the app in an emergency; call 10111 or 112.
+UCANFINE is a reporting tool. We are not a traffic authority, the police or an emergency service. Do not rely on the app in an emergency; call 10111 or 112.
 
 **The app is provided "as is". We do not guarantee that it will always be available, error-free or compatible with your phone, or that any submission will be accepted, prosecuted or result in a fine.**
 
 ## 13. Limitation of liability
 
-**To the extent the law allows, U CANFINE is not liable for any loss, injury or damage arising from your use of the app, including from actions you take to capture evidence, from offenders or third parties, or from decisions of authorities or courts. Our total liability to you is limited to the rewards owed to you under these terms.** You indemnify us against claims arising from your breach of these terms or the law. Nothing in these terms limits liability for gross negligence or any right you have under the Consumer Protection Act that cannot be excluded.
+**To the extent the law allows, UCANFINE is not liable for any loss, injury or damage arising from your use of the app, including from actions you take to capture evidence, from offenders or third parties, or from decisions of authorities or courts. Our total liability to you is limited to the rewards owed to you under these terms.** You indemnify us against claims arising from your breach of these terms or the law. Nothing in these terms limits liability for gross negligence or any right you have under the Consumer Protection Act that cannot be excluded.
 
 ## 14. Changes
 

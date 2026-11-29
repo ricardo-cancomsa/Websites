@@ -1,6 +1,6 @@
-# U CANFINE Site — Build Plan
+# UCANFINE Site — Build Plan
 
-Source of truth for copy and requirements: `U CANFINE Website — Design & Build Brief.md`.
+Source of truth for copy and requirements: `UCANFINE Website — Design & Build Brief.md`.
 This file records how the site is built, the decisions taken, and the implementation tasks.
 
 ## Decisions

@@ -1,12 +1,12 @@
 ---
-title: Delete your U CANFINE account
-description: How to delete your U CANFINE account and personal information, and what we must keep.
+title: Delete your UCANFINE account
+description: How to delete your UCANFINE account and personal information, and what we must keep.
 permalink: /delete-account/
 layout: base.njk
 ---
 <div class="wrap">
 
-# Delete your U CANFINE account
+# Delete your UCANFINE account
 
 You can ask us to delete your account and personal information at any time.
 
