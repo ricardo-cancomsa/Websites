@@ -139,7 +139,7 @@ Use the copy below as written. Section labels in *italics* are for the agent and
 >
 > **Never put yourself at risk.** Do not confront, follow or approach anyone. Capture only what you can safely see from where you are.
 >
-> **Built for court.** Original, unedited files, a recorded chain of custody, and the date, time and location on every capture. If you are subpoenaed to give evidence, \[UCANFINE's legal team will support you at no cost\].
+> **Built for court.** Original, unedited files, a recorded chain of custody, and the date, time and location on every capture.
 
 *Rewards (icon `wallet`)*
 
@@ -198,8 +198,6 @@ Version 1.0 · Last updated: \[DATE\]
 ### 1. Who we are
 
 UCANFINE is operated by \[REGISTERED COMPANY NAME\] (registration number \[NUMBER\]), \[PHYSICAL ADDRESS\], South Africa ("UCANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
-
-Our Information Officer is \[NAME\], privacy@ucanfine.co.za, \[PHONE\].
 
 This policy applies to the UCANFINE mobile app, the website ucanfine.co.za and the UCANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
 
@@ -393,20 +391,20 @@ These terms are governed by the laws of South Africa. Please contact us first at
 
 The site can be built now with placeholders, but it cannot go live until these are answered. The first five block publication.
 
-- [ ] **Operating entity.** Which registered company operates UCANFINE: its name, registration number, physical address and phone. Needed for the footer, both legal pages and ECTA section 43.
+- [x] **Operating entity.** Which registered company operates UCANFINE: its name, registration number, physical address and phone. Needed for the footer, both legal pages and ECTA section 43. Answered: UCANFINE (Pty) Ltd, reg. no. 2019/444933/07, Unit B3, The Gantry, cnr Witkoppen Road and The Straight Avenue, Pineslopes, Fourways, 2051, 0860 55 55 33.
 - [ ] **Information Officer.** Name the Information Officer and confirm registration with the Information Regulator.
-- [ ] **Reward trigger.** Sources conflict: the attorney briefing says the user is paid once the fine is issued; the decks say on approval and collection of the fine. Pick one for Home, Terms 8.1 and the FAQ.
+- [x] **Reward trigger.** Sources conflict: the attorney briefing says the user is paid once the fine is issued; the decks say on approval and collection of the fine. Pick one for Home, Terms 8.1 and the FAQ. Answered: issued.
 - [ ] **Retention periods.** Device media retention is 7 days in the bug list (issue 18) and 60 days in BUG-005. Also set periods for evidence, declined submissions and verification documents (Privacy Policy section 8).
 - [ ] **Attorney review.** Have both legal pages reviewed, especially the processing of offenders' information (alleged criminal behaviour is special personal information under POPIA), the biometric selfie consent, and the liability clauses.
-- [ ] **Free legal support in court.** The DPP deck promises legal representation at no cost. Confirm it is a firm commitment before it appears on the site (Home safety section, Terms 7).
+- [x] **Free legal support in court.** The DPP deck promises legal representation at no cost. Confirm it is a firm commitment before it appears on the site (Home safety section, Terms 7). Decided: removed from Home; Terms 7 keeps "where we elect to".
 - [ ] **Reaction-unit service.** Is it launching? If not, remove it from the FAQ and Terms 10.
-- [ ] **Mailboxes.** Create info@, support@ and privacy@ucanfine.co.za, and name a contact for authorities and partners.
+- [ ] **Mailboxes.** Create info@, support@ and privacy@ucanfine.co.za, and name a contact for authorities and partners. Contact named: Warren Swales, warren@ucanfine.com, 072 731 1270.
 - [ ] **Account deletion in the app.** Confirm the in-app path, and what happens to submissions still under review.
 - [ ] **Brand files.** Logo supplied as PNG and the palette taken from it. Still wanted: an SVG version of the logo.
 - [ ] **Store listings.** App Store and Google Play URLs for the badges, and add `/privacy-policy` and `/delete-account` to both listings.
 - [ ] **App links.** Point the app's Terms of Use, Privacy Policy and Disclaimer links to `/terms`, `/privacy-policy` and `/disclaimer` (closes BUG-002 and issue 5).
 - [ ] **PAIA manual.** Publish one, or state it is available on request.
-- [ ] **Free legal support wording.** Home promises it firmly; Terms 7 hedges ("where we elect to"). Pick one.
+- [x] **Free legal support wording.** Home promises it firmly; Terms 7 hedges ("where we elect to"). Pick one. Decided: removed from Home; Terms 7 unchanged.
 - [ ] **Reward trigger in the FAQ.** The reward trigger item above names the FAQ, but no FAQ answer mentions rewards.
 - [ ] **"Get the app" button.** Until the store listings go live it points at `#contact`. Keep it, or hide it until live?
 - [ ] **Hero image.** Quick Capture mock-up on black, or the 2400 px hero photo? Built with the mock-up for now.

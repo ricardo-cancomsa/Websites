@@ -11,8 +11,6 @@ updated: "[DATE]"
 
 UCANFINE is operated by {{ site.companyName }} (registration number {{ site.regNo }}), {{ site.address }}, South Africa ("UCANFINE", "we", "us"). We are the responsible party for the personal information described in this policy.
 
-Our Information Officer is {{ site.infoOfficer }}, [{{ site.emailPrivacy }}](mailto:{{ site.emailPrivacy }}), {{ site.phone }}.
-
 This policy applies to the UCANFINE mobile app, the website {{ site.domain }} and the UCANFINE Adjudication Centre. It covers two groups of people: **users** who register and submit evidence, and **people who appear in evidence**, such as drivers, vehicle owners and bystanders.
 
 ## 2. Information we collect from users

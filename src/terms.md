@@ -51,7 +51,7 @@ Every submission is reviewed by qualified traffic officers at the UCANFINE Adjud
 
 ## 7. Court appearances
 
-**By using UCANFINE you agree to give evidence in court about your submission if you are subpoenaed.** We will tell you if this is required and, {{ site.legalSupportTerms }}. If you fail to comply with a subpoena, you may face legal consequences and your account may be suspended.
+**By using UCANFINE you agree to give evidence in court about your submission if you are subpoenaed.** We will tell you if this is required and, where we elect to, our legal team will support you at no cost to you. If you fail to comply with a subpoena, you may face legal consequences and your account may be suspended.
 
 ## 8. Rewards
 
