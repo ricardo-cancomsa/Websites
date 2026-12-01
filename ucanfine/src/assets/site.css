@@ -104,16 +104,12 @@ main > .wrap { padding-top: 2rem; }
 .lucide { width: 2rem; height: 2rem; color: var(--red); }
 
 .shot {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 100%;
   max-width: 16rem;
-  aspect-ratio: 9 / 19.5;
-  padding: 1rem;
-  border: 2px dashed currentColor;
+  height: auto;
   border-radius: 24px;
-  text-align: center;
-  font-size: 15px;
+  box-shadow: 0 4px 24px rgb(0 0 0 / 0.15);
 }
 
 #faq details { border-bottom: 1px solid var(--mist); }
