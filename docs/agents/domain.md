@@ -19,7 +19,10 @@ Single-context repo:
 ├── docs/adr/
 │   ├── 0001-example-decision.md
 │   └── 0002-another-decision.md
-└── src/
+└── <site>/          one self-contained folder per website, e.g. ucanfine/
+    ├── package.json
+    ├── eleventy.config.js
+    └── src/
 ```
 
 ## Use the glossary's vocabulary
